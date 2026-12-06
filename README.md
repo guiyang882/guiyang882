@@ -1,4 +1,4 @@
-# Guiyang Liu (刘贵阳)
+# Guiyang Liu
 
 **Algorithm Engineer @ Alibaba Cloud** · Hangzhou, China
 
